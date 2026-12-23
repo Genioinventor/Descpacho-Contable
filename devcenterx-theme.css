@@ -324,3 +324,58 @@ body *:not(.spinner):not(.loading-spinner):not([class*="spin"])::after {
   }
   .sidebar .sb-foot { width: 100%; margin: 0 !important; flex-wrap: wrap; }
 }
+
+/* Copper details: frames, rules, badges and step numerals. Red stays the main action color. */
+:root {
+  --dcx-copper-ink: var(--dcx-copper-deep);
+  --dcx-copper-line: color-mix(in srgb, var(--dcx-copper-deep) 58%, transparent);
+  --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper-deep) 10%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dcx-copper-ink: var(--dcx-copper);
+    --dcx-copper-line: color-mix(in srgb, var(--dcx-copper) 55%, transparent);
+    --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper) 12%, transparent);
+  }
+}
+.splash-logo {
+  border: 1px solid var(--dcx-copper-line) !important;
+  border-radius: 16px !important;
+  padding: 6px !important;
+  background-color: var(--dcx-copper-soft) !important;
+}
+.page-head h2 {
+  text-decoration: underline !important;
+  text-decoration-color: var(--dcx-copper-ink) !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 8px !important;
+}
+.card {
+  border-top: 2px solid var(--dcx-copper-ink) !important;
+}
+.section-title .num {
+  background: var(--dcx-copper-soft) !important;
+  background-image: none !important;
+  border: 1px solid var(--dcx-copper-line) !important;
+  color: var(--dcx-copper-ink) !important;
+}
+.sb-brand .mark {
+  outline: 2px solid var(--dcx-copper-ink) !important;
+  outline-offset: 2px;
+}
+.sb-nav .ic {
+  border: 1px solid var(--dcx-copper-line) !important;
+  border-radius: 8px !important;
+  color: var(--dcx-copper-ink) !important;
+  background-color: var(--dcx-copper-soft) !important;
+}
+.nav-btn.active {
+  box-shadow: inset 2px 0 0 var(--dcx-copper-ink) !important;
+}
+.nav-btn:hover {
+  border-color: var(--dcx-copper-line) !important;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--dcx-copper-ink) !important;
+  box-shadow: 0 0 0 3px var(--dcx-copper-soft) !important;
+}
