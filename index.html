@@ -7,9 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=9">
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#7c5cff">
+  <meta name="theme-color" content="#6db8ff">
   
   <script src="vendor/html2canvas.min.js"></script>
   <script src="vendor/jspdf.umd.min.js"></script>
@@ -17,7 +17,7 @@
   <!-- Firebase (compat) for simple Firestore usage -->
   <script src="vendor/firebase-app-compat.js"></script>
   <script src="vendor/firebase-firestore-compat.js"></script>
-  <link rel="stylesheet" href="devcenterx-theme.css?v=6">
+  <link rel="stylesheet" href="devcenterx-theme.css?v=9">
 </head>
 <body>
 
@@ -106,7 +106,7 @@
             </div>
             <div class="field" style="margin-top:12px;">
               <label>Nota (Invisible en imagen)</label>
-              <textarea id="clientNote" placeholder="Texto escondido que no saldrá en el ticket visible..." rows="3" style="width:100%; resize:vertical; padding:10px; border-radius:8px; border:1px solid rgba(124,92,255,.45); background:transparent; color:var(--text); font-family:inherit; outline:none;"></textarea>
+              <textarea id="clientNote" placeholder="Texto escondido que no saldrá en el ticket visible..." rows="3" style="width:100%; resize:vertical; padding:10px; border-radius:8px; border:1px solid rgba(109, 184, 255, .45); background:transparent; color:var(--text); font-family:inherit; outline:none;"></textarea>
             </div>
           </div>
 
@@ -162,7 +162,7 @@
               <!-- CLIENTE + COMPROBANTE -->
               <div style="display:flex; justify-content:space-between; align-items:stretch; margin-bottom:8px; gap:6px;">
                 <div style="flex:1; border:1px solid #000; border-radius:3px; overflow:hidden; font-size:9px; display:flex; flex-direction:column;">
-                  <div style="background:#eaeaea; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">DATOS DEL CLIENTE</div>
+                  <div style="background:#e5e9ee; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">DATOS DEL CLIENTE</div>
                   <table style="width:100%; border-collapse:collapse; font-size:9px; flex:1;">
                     <tr style="border-bottom:1px solid #eee;">
                       <td style="font-weight:bold; padding:4px 6px; width:1%; white-space:nowrap; color:#111;">Nombre :</td>
@@ -180,7 +180,7 @@
                 </div>
 
                 <div style="width:170px; border:1px solid #000; border-radius:3px; overflow:hidden; font-size:9px; display:flex; flex-direction:column;">
-                  <div style="background:#eaeaea; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">DATOS DEL COMPROBANTE</div>
+                  <div style="background:#e5e9ee; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">DATOS DEL COMPROBANTE</div>
                   <table style="width:100%; border-collapse:collapse; font-size:9px; flex:1;">
                     <tr style="border-bottom:1px solid #eee;">
                       <td style="font-weight:bold; padding:4px 6px; width:1%; white-space:nowrap; color:#111;">Folio :</td>
@@ -202,7 +202,7 @@
               <div style="border:1px solid #000; border-radius:3px; overflow:hidden; margin-bottom:8px; min-height:220px; display:flex; flex-direction:column; background:#fff;">
                 <table class="cfdi-table" style="width:100%; border-collapse:collapse; font-size:9px; flex:1;">
                   <thead id="sheetThead">
-                    <tr style="border-bottom:1px solid #000; background:#eaeaea;">
+                    <tr style="border-bottom:1px solid #000; background:#e5e9ee;">
                       <th style="padding:4px 6px; text-align:left; border-right:1px solid #000; font-weight:bold; letter-spacing:.03em;">Descripción</th>
                       <th style="padding:4px 6px; text-align:center; border-right:1px solid #000; width:55px; font-weight:bold;">Cant</th>
                       <th style="padding:4px 6px; text-align:right; width:85px; font-weight:bold;">Precio</th>
@@ -215,11 +215,11 @@
               <!-- TOTALES + IMPORTE CON LETRA -->
               <div style="display:flex; justify-content:space-between; align-items:stretch; border:1px solid #000; border-radius:3px; overflow:hidden; margin-bottom:8px; font-size:9px;">
                 <div style="flex:1; border-right:1px solid #000; display:flex; flex-direction:column;">
-                  <div style="background:#eaeaea; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">IMPORTE CON LETRA</div>
+                  <div style="background:#e5e9ee; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">IMPORTE CON LETRA</div>
                   <div id="sheetWords" style="padding:5px 6px; font-size:8.5px; font-weight:600;">DOSCIENTOS CINCUENTA PESOS</div>
                 </div>
                 <div style="width:190px; display:flex; flex-direction:column;">
-                  <div style="background:#eaeaea; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">TOTALES</div>
+                  <div style="background:#e5e9ee; border-bottom:1px solid #000; text-align:center; font-weight:bold; padding:3px; letter-spacing:.04em;">TOTALES</div>
                   <div style="flex:1; display:flex; align-items:center; justify-content:space-between; padding:6px 8px;">
                     <span style="font-weight:800; font-size:10.5px;">TOTAL :</span>
                     <span style="font-weight:800; font-size:11px;" id="shTotal">$250.00</span>

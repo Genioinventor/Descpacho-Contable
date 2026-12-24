@@ -4,8 +4,8 @@
   "description": "Genera tickets, recibos y cotizaciones profesionales sin conexión",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0f1116",
-  "theme_color": "#7c5cff",
+  "background_color": "#111823",
+  "theme_color": "#b3261e",
   "orientation": "portrait-primary",
   "icons": [
     {

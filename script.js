@@ -529,14 +529,14 @@ function updateSheet(){
     const sheetThead = document.getElementById('sheetThead');
     if(sheetThead){
       sheetThead.innerHTML = showSubtotal ? `
-        <tr style="border-bottom:1px solid #000; background:#eaeaea;">
+        <tr style="border-bottom:1px solid #000; background:#e5e9ee;">
           <th style="padding:4px 6px; text-align:left; border-right:1px solid #000; font-weight:bold; letter-spacing:.03em;">Descripción</th>
           <th style="padding:4px 6px; text-align:center; border-right:1px solid #000; width:45px; font-weight:bold;">Cant</th>
           <th style="padding:4px 6px; text-align:right; border-right:1px solid #000; width:65px; font-weight:bold;">Precio</th>
           <th style="padding:4px 6px; text-align:right; width:70px; font-weight:bold;">Subtotal</th>
         </tr>
       ` : `
-        <tr style="border-bottom:1px solid #000; background:#eaeaea;">
+        <tr style="border-bottom:1px solid #000; background:#e5e9ee;">
           <th style="padding:4px 6px; text-align:left; border-right:1px solid #000; font-weight:bold; letter-spacing:.03em;">Descripción</th>
           <th style="padding:4px 6px; text-align:center; border-right:1px solid #000; width:55px; font-weight:bold;">Cant</th>
           <th style="padding:4px 6px; text-align:right; width:85px; font-weight:bold;">Precio</th>
@@ -660,7 +660,7 @@ function showProfitTooltip(e){
   tooltip.style.cssText = `
     position: fixed;
     background: #111;
-    color: #2fd07a;
+    color: #1f66a8;
     padding: 8px 12px;
     border-radius: 6px;
     font-size: 12px;
@@ -668,7 +668,7 @@ function showProfitTooltip(e){
     font-weight: 600;
     z-index: 9999;
     pointer-events: none;
-    border: 1px solid #2fd07a;
+    border: 1px solid #1f66a8;
     box-shadow: 0 4px 12px rgba(0,0,0,0.4);
     opacity: 0;
     transform: translateY(4px);
@@ -748,7 +748,7 @@ function buildTicketCardHtml(h, showDeleteLocal = false){
           <div><strong>Marca:</strong> ${escapeHtml(h.brand || '-')}</div>
           <div><strong>Fecha:</strong> ${new Date(h.date).toLocaleString()}</div>
         </div>
-        ${h.note ? `<div style="margin-bottom:12px; font-size:12px; color:var(--violet-2); background:rgba(124,92,255,.1); padding:8px; border-radius:6px; border:1px dashed var(--violet-2);"><strong>Nota oculta:</strong><br><span style="white-space:pre-wrap;">${escapeHtml(h.note)}</span></div>` : ''}
+        ${h.note ? `<div style="margin-bottom:12px; font-size:12px; color:var(--violet-2); background:rgba(109, 184, 255, .1); padding:8px; border-radius:6px; border:1px dashed var(--violet-2);"><strong>Nota oculta:</strong><br><span style="white-space:pre-wrap;">${escapeHtml(h.note)}</span></div>` : ''}
         <table class="history-table">
           <thead>
             <tr>
@@ -1138,7 +1138,7 @@ function unlockActions(){
   });
   const hint = document.getElementById('uploadHint');
   if(hint){
-    hint.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#2fd07a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Ticket guardado — ahora puedes descargar o compartir';
+    hint.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#1f66a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Ticket guardado — ahora puedes descargar o compartir';
     hint.style.color = 'var(--success)';
   }
   const upBtn = document.getElementById('uploadBtn');
